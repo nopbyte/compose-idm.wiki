@@ -3,7 +3,7 @@
 ## General Description
 COMPOSE IDM offers an identity management platform.  COMPOSE IDM provides APIs (with or without captcha verification) to create users. Also, COMPOSE IDM has proper OAuth2 interfaces to make it friendly with external (to compose) applications that may desire to integrate users with COMPOSE IDM.
 
-## The Basic Model
+## The Attribute Based Model of COMPOSE IDM
 
 COMPOSE IDM is an attribute based IDM system described initially in this deliverable: 
 
